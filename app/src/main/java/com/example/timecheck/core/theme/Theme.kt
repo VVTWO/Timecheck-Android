@@ -1,6 +1,5 @@
-package com.example.timecheck.ui.theme
+package com.example.timecheck.core.theme
 
-import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
